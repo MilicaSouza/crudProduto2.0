@@ -1,10 +1,3 @@
-/*
- * Classe MenuProdutos
- * Interface de usuário via Terminal (console). Exibe o menu de opções,
- * lê os dados digitados pelo usuário com Scanner e chama o ProdutoDAO.
- */
-
-
 import java.sql.SQLException;
 import java.util.List;
 import java.util.Scanner;
